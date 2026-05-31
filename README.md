@@ -1,3 +1,13 @@
+## 🚧 Project Status
+
+This project is currently under active development and is not yet complete.
+
+New features, improvements, and refinements are being added continuously as part of my learning journey in Data Analytics, Data Science, Machine Learning, and AI Engineering.
+
+The current version represents an ongoing work-in-progress, and the architecture, functionality, and documentation may evolve over time.
+
+Feedback, suggestions, and contributions are always welcome.
+
 # SwissLegal Intelligence Lab
 
 SwissLegal Intelligence Lab is a fully self-contained, educational Python project that demonstrates a complete data science and natural language processing (NLP) workflow applied to Swiss Federal Supreme Court decisions. The repository is designed as a GitHub-ready portfolio piece that walks through a practical end-to-end case: from data ingestion to explainable AI and an interactive Streamlit dashboard.
