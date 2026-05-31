@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+nltk
+spacy
+sentence-transformers
+transformers
+torch
+sqlalchemy
+python-dotenv
+joblib
+shap
+pytest
